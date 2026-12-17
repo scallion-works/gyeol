@@ -8,8 +8,8 @@
 
 | | |
 |---|---|
-| **Version** | 1.0 alpha 2 – all versions under [Releases](https://github.com/scallion-works/gyeol/releases) |
-| **Mac** | Apple silicon (M1 or newer), macOS 11 or newer |
+| **Version** | 1.0 alpha 3 – all versions under [Releases](https://github.com/scallion-works/gyeol/releases) |
+| **Mac** | Apple silicon (M1 or newer), macOS 12 or newer |
 | **File** | Gyeol.zip |
 | **Activation** | None – no key, no account |
 

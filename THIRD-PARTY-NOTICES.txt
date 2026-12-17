@@ -1,4 +1,4 @@
-THIRD-PARTY NOTICES – 결 Gyeol 1.0 alpha 2
+THIRD-PARTY NOTICES – 결 Gyeol 1.0 alpha 3
 
 Gyeol itself is © 2026 Timmy (Scallion.Works) and licensed under the PolyForm Strict
 License 1.0.0 (see LICENSE.md). It contains the following independent components, each
@@ -45,6 +45,7 @@ cffi                                     2.1.1      MIT-0
 cryptography                             50.0.2     Apache-2.0 OR BSD-3-Clause
 numpy                                    2.5.5      BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0
 pillow                                   12.3.0     MIT-CMU
+proxy_tools                              0.1.0      BSD-2-Clause (repository licence; package metadata says MIT)
 pycparser                                3.12       BSD-3-Clause
 pyobjc-core                              13.1       MIT
 pyobjc-framework-Cocoa                   13.1       MIT
@@ -55,6 +56,7 @@ pyobjc-framework-WebKit                  13.1       MIT
 pywebview                                6.2.1      BSD License
 rawpy                                    0.28.0     MIT
 scipy                                    1.18.1     BSD License
+tifffile                                 2026.12.12  BSD-3-Clause
 typing_extensions                        4.16.0     PSF-2.0
 LibRaw (inside rawpy)                    0.22.2     LGPL-2.1-only OR CDDL-1.0 (used here under LGPL-2.1)
 libjpeg-turbo (inside rawpy)                        IJG AND BSD-3-Clause AND Zlib
@@ -4554,6 +4556,42 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
 ==============================================================================
+proxy_tools 0.1.0 – proxy_tools-LICENSE.txt
+(third-party/proxy_tools-LICENSE.txt)
+==============================================================================
+
+The BSD License (BSD)
+
+Copyright (c) 2013 Armin Ronacher
+Copyright (c) 2014 Jonathan Tushman
+
+Redistribution and use in source and binary forms, with or without modification,
+are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this
+   list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
+ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
+WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR
+ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
+(INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
+ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+(proxy_tools ships no licence file in its package. This is the licence of its
+repository, github.com/jtushman/proxy_tools, LICENSE.txt, in the standard
+two-clause BSD wording; the package metadata names MIT.)
+
+
+==============================================================================
 pycparser 3.12 – LICENSE
 (lib/python3.1/site-packages/pycparser-3.12.dist-info/licenses/LICENSE)
 ==============================================================================
@@ -6160,6 +6198,43 @@ License: LGPL-2.1-or-later
     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
     Lesser General Public License for more details.
     https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html
+
+
+==============================================================================
+tifffile 2026.12.12 – LICENSE
+(lib/python3.1/site-packages/tifffile-2026.12.12.dist-info/licenses/LICENSE)
+==============================================================================
+
+BSD-3-Clause license
+
+Copyright (c) 2008-2026, Christoph Gohlke
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice,
+   this list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution.
+
+3. Neither the name of the copyright holder nor the names of its
+   contributors may be used to endorse or promote products derived from
+   this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE
+LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR
+CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF
+SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS
+INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN
+CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)
+ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+POSSIBILITY OF SUCH DAMAGE.
 
 
 ==============================================================================
