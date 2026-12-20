@@ -1,4 +1,4 @@
-THIRD-PARTY NOTICES – 결 Gyeol 1.0 alpha 3
+THIRD-PARTY NOTICES – 결 Gyeol 1.0 alpha 4
 
 Gyeol itself is © 2026 Timmy (Scallion.Works) and licensed under the PolyForm Strict
 License 1.0.0 (see LICENSE.md). It contains the following independent components, each

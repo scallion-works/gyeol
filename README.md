@@ -3,12 +3,12 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/scallion-works/gyeol/releases/latest/download/Gyeol.zip"><b>Download Gyeol</b></a> (58 MB)
+  <a href="https://github.com/scallion-works/gyeol/releases/latest/download/Gyeol.zip"><b>Download Gyeol</b></a> (59 MB)
 </p>
 
 | | |
 |---|---|
-| **Version** | 1.0 alpha 3 – all versions under [Releases](https://github.com/scallion-works/gyeol/releases) |
+| **Version** | 1.0 alpha 4 – all versions under [Releases](https://github.com/scallion-works/gyeol/releases) |
 | **Mac** | Apple silicon (M1 or newer), macOS 12 or newer |
 | **File** | Gyeol.zip |
 | **Activation** | None – no key, no account |
